@@ -3687,6 +3687,14 @@
       "instructions": [],
       "image": "",
       "source": "scrape"
+    },
+    "https://parsleyandicing.com/pumpkin-olive-oil-cake/#recipe": {
+      "title": "Pumpkin Olive Oil Cake",
+      "description": "",
+      "ingredients": [],
+      "instructions": [],
+      "image": "https://parsleyandicing.com/wp-content/uploads/2022/08/pumpkin-olive-oil-cake-for-site.jpg",
+      "source": "scrape"
     }
   },
   "manualRecipes": []
